@@ -1,3 +1,5 @@
+> **Note:** this is an unmodified fork of the course starter code by [AlessandroMarinai](https://github.com/AlessandroMarinai/MaskArchitectureAnomaly_CourseProject). The finished group project, with experiments and results, is in [FAMLDL](https://github.com/GrootisAfk/FAMLDL).
+
 # Mask Architecture for Road Scenes
 This is the starting repository for two projects:
 - Mask Architecture Anomaly Segmentation for Road Scenes  [[Project Description](https://drive.google.com/file/d/1Vz08DHsP_mojpCTAQTR6NHVq-2rEqAZM/view?usp=sharing)]
